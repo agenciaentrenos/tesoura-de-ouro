@@ -48,24 +48,28 @@
       toggle.setAttribute('aria-label', 'Abrir menu');
     }
   };
+  const focusSection = section => {
+    const target = section.querySelector('h1, h2, h3') || section;
+    const previous = target.getAttribute('tabindex');
+    target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+    target.addEventListener('blur', () => {
+      if (previous === null) target.removeAttribute('tabindex');
+      else target.setAttribute('tabindex', previous);
+    }, { once: true });
+  };
   toggle.addEventListener('click', () => setState(!open));
   document.querySelectorAll('[data-mobile-menu-close]').forEach(element => element.addEventListener('click', () => setState(false)));
-  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    setState(false);
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', event => {
     const destination = new URL(link.href, location.href);
-    if (destination.origin === location.origin && destination.pathname === location.pathname && destination.hash) {
-      const section = document.getElementById(decodeURIComponent(destination.hash.slice(1)));
-      const target = section?.querySelector('h1, h2, h3') || section;
-      if (target) {
-        const previous = target.getAttribute('tabindex');
-        target.setAttribute('tabindex', '-1');
-        target.focus({ preventScroll: true });
-        target.addEventListener('blur', () => {
-          if (previous === null) target.removeAttribute('tabindex');
-          else target.setAttribute('tabindex', previous);
-        }, { once: true });
-      }
-    }
+    const samePage = destination.origin === location.origin && destination.pathname === location.pathname && destination.hash;
+    const section = samePage ? document.getElementById(decodeURIComponent(destination.hash.slice(1))) : null;
+    if (!section) { setState(false); return; }
+    event.preventDefault();
+    setState(false, false);
+    if (location.hash !== destination.hash) history.pushState(null, '', destination.hash);
+    section.scrollIntoView({ block: 'start' });
+    focusSection(section);
   }));
   document.addEventListener('keydown', event => {
     if (!open) return;
