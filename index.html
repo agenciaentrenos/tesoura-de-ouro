@@ -15,6 +15,92 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="mobile-ui.css">
 <script src="mobile-ui.js" defer></script>
+<style>
+/* Conversão e acessibilidade: mantém a paleta e as fontes existentes. */
+:is(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid #805718;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px var(--cream);
+}
+.site-header :is(a, button):focus-visible,
+.hero a:focus-visible,
+.whatsapp-float:focus-visible {
+  outline-color: var(--gold-light);
+  box-shadow: 0 0 0 2px var(--dark);
+}
+.quick-booking {
+  max-width: 760px;
+  margin: 32px auto;
+  padding: clamp(20px, 4vw, 32px);
+  border: 1px solid #d8cbb6;
+  border-radius: 16px;
+  background: var(--cream);
+  text-align: left;
+}
+.quick-booking h3 {
+  margin: 0 0 12px;
+  color: var(--dark);
+  font: 400 clamp(1.5rem, 3vw, 2rem)/1.2 Georgia, serif;
+}
+.quick-booking p { max-width: none; }
+.quick-booking-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.quick-booking-field { min-width: 0; }
+.quick-booking label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-weight: 700;
+}
+.quick-booking select {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 8px;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  background: var(--cream);
+  color: var(--text);
+  font: inherit;
+}
+.quick-booking .quick-booking-note {
+  margin: 16px 0 0;
+  font-size: .9rem;
+}
+.copy-address {
+  display: block;
+  min-height: 48px;
+  margin: 16px auto 0;
+  padding: 12px 20px;
+  border: 1px solid #b6a381;
+  border-radius: 12px;
+  background: var(--cream);
+  color: var(--dark);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.copy-address:hover { background: var(--gold-light); }
+.copy-address[hidden] { display: none; }
+.cta-section .copy-address-status {
+  min-height: 3.3em;
+  margin: 8px auto 16px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 820px) {
+  .quick-booking-fields { grid-template-columns: minmax(0, 1fr); }
+  .quick-booking .hero-cta { width: 100%; }
+  #contato :is(a, button, select) {
+    scroll-margin-top: calc(var(--site-header-height, 88px) + 20px);
+    scroll-margin-bottom: calc(var(--mobile-bar-height, 76px) + 20px);
+  }
+}
+</style>
 <title>Espaço de Beleza Tesoura de Ouro | Cabelo, Estética e Noivas em Dourados, MS</title>
 <script type="application/ld+json">
 {
@@ -69,10 +155,130 @@
 <section class="section testimonials" id="avaliacoes"><span class="eyebrow">AVALIAÇÕES DO GOOGLE</span><h2>Quem vive a experiência recomenda</h2><p class="section-lead"><strong>5,0 estrelas</strong> · 330 avaliações no Google</p><div class="cards"><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“Excelente atendimento ótimo!! Recomendo.”</p><cite>— Maria Eulina</cite></blockquote><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“Passei no Tesoura de Ouro pra cortar o cabelo e foi a melhor escolha. Fui super bem atendida, o corte ficou impecável, do jeitinho que pedi. Saí de lá me sentindo renovada!”</p><cite>— Jessica Pedroso</cite></blockquote><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“Fiz cabelo, pé, mão e massagem. Todos os atendimentos foram ótimos; da dona às colaboradoras, todas muito simpáticas e profissionais!”</p><cite>— Kamila Teodoro</cite></blockquote><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“O salão cuida das minhas luzes há 15 anos. Além dos cabelos perfeitos, tem um ambiente acolhedor. Super indico!”</p><cite>— Margareth Hortênci</cite></blockquote></div><a class="reviews-cta" href="https://www.google.com/search?q=avalia%C3%A7%C3%B5es+sobre+sal%C3%A3o+de+beleza+tesoura+de+ouro+dourados" target="_blank" rel="noopener noreferrer">Ver mais avaliações no Google →</a></section>
 <section class="section process"><span class="eyebrow">FALE COM NOSSA EQUIPE</span><h2>Seu próximo momento de beleza começa aqui</h2><div class="steps"><div><strong>01</strong><h3>Abra o WhatsApp</h3><p>Fale com nossa equipe para consultar serviços, profissionais e horários disponíveis.</p></div><div><strong>02</strong><h3>Conte o que você procura</h3><p>Informe o serviço desejado e sua preferência de dia e horário.</p></div><div><strong>03</strong><h3>Combine os detalhes</h3><p>Confirme os detalhes com nossa equipe. Para cancelar, avise com no mínimo 3 horas de antecedência.</p></div></div><p><a class="hero-cta" href="https://wa.me/556798458335" target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp →</a></p></section>
 <section class="section instagram-section" id="instagram"><span class="eyebrow">ACOMPANHE NOSSO TRABALHO</span><h2>Veja nossas novidades no Instagram</h2><p class="section-lead">Confira nossos trabalhos, novidades e inspirações no perfil oficial do salão.</p><a class="instagram-cta" href="https://www.instagram.com/salao.tesouradeouroms/" target="_blank" rel="noopener noreferrer">Ver Instagram @salao.tesouradeouroms →</a></section>
-<section class="cta-section" id="contato"><span class="eyebrow">SEU MOMENTO COMEÇA AGORA</span><h2>Está na hora de cuidar de você</h2><p>Fale com nossa equipe pelo WhatsApp.</p><a class="hero-cta" href="https://wa.me/556798458335" target="_blank" rel="noopener noreferrer">Consultar horários pelo WhatsApp <span aria-hidden="true">→</span></a><p class="contact-info">R. Manoel Santiago, 850 — Dourados/MS<br>Segunda a sábado, das 9h às 19h.</p><a class="hero-cta" href="https://www.google.com/maps/dir/?api=1&destination=R.+Manoel+Santiago,+850+-+Dourados,+MS&travelmode=driving" target="_blank" rel="noopener noreferrer">Como chegar →</a></section>
+<section class="cta-section" id="contato"><span class="eyebrow">SEU MOMENTO COMEÇA AGORA</span><h2>Está na hora de cuidar de você</h2><p>Fale com nossa equipe pelo WhatsApp.</p><a class="hero-cta" href="https://wa.me/556798458335" target="_blank" rel="noopener noreferrer">Consultar horários pelo WhatsApp <span aria-hidden="true">→</span></a>
+<div class="quick-booking" role="group" aria-labelledby="quick-booking-title" aria-describedby="quick-booking-help">
+  <h3 id="quick-booking-title">Pré-agendamento rápido</h3>
+  <p id="quick-booking-help">Escolha suas preferências e consulte a disponibilidade com nossa equipe pelo WhatsApp.</p>
+  <div class="quick-booking-fields">
+    <div class="quick-booking-field">
+      <label for="booking-category">Categoria</label>
+      <select id="booking-category" name="categoria">
+        <option>Cabelo</option>
+        <option>Mãos e pés</option>
+        <option>Estética</option>
+        <option>Noivas e eventos</option>
+        <option selected>Atendimento geral</option>
+      </select>
+    </div>
+    <div class="quick-booking-field">
+      <label for="booking-day">Dia de preferência</label>
+      <select id="booking-day" name="dia">
+        <option selected>A combinar</option>
+        <option>Segunda-feira</option>
+        <option>Terça-feira</option>
+        <option>Quarta-feira</option>
+        <option>Quinta-feira</option>
+        <option>Sexta-feira</option>
+        <option>Sábado</option>
+      </select>
+    </div>
+    <div class="quick-booking-field">
+      <label for="booking-period">Turno de preferência</label>
+      <select id="booking-period" name="turno">
+        <option selected>A combinar</option>
+        <option>Manhã (9h–12h)</option>
+        <option>Tarde (12h–17h)</option>
+        <option>Fim da tarde (17h–19h)</option>
+      </select>
+    </div>
+  </div>
+  <a class="hero-cta" id="booking-whatsapp" href="https://wa.me/556798458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20para%20um%20pr%C3%A9-agendamento.%0ACategoria%3A%20Atendimento%20geral%0ADia%20de%20prefer%C3%AAncia%3A%20A%20combinar%0ATurno%20de%20prefer%C3%AAncia%3A%20A%20combinar" target="_blank" rel="noopener noreferrer" aria-describedby="booking-note">Consultar disponibilidade no WhatsApp <span aria-hidden="true">→</span></a>
+  <p class="quick-booking-note" id="booking-note">Abre em nova aba. O horário só será confirmado após combinar os detalhes com a equipe.</p>
+  <noscript><p>Para informar suas preferências, escreva a categoria, o dia e o turno na conversa do WhatsApp.</p></noscript>
+</div>
+<p class="contact-info">R. Manoel Santiago, 850 — Dourados/MS<br>Segunda a sábado, das 9h às 19h.</p>
+<button class="copy-address" id="copy-address" type="button" aria-describedby="copy-address-status" hidden>Copiar endereço</button>
+<p class="copy-address-status" id="copy-address-status" role="status" aria-live="polite" aria-atomic="true"></p>
+<a class="hero-cta" href="https://www.google.com/maps/dir/?api=1&destination=R.+Manoel+Santiago,+850+-+Dourados,+MS&travelmode=driving" target="_blank" rel="noopener noreferrer">Como chegar →</a></section>
 </main>
 <a class="whatsapp-float" href="https://wa.me/556798458335" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">WhatsApp</a>
 <footer><strong>Espaço de Beleza Tesoura de Ouro</strong><p>+ de 30 anos transformando beleza em arte.</p><p>Pagamentos: PIX, dinheiro, débito e crédito.</p><a href="https://wa.me/556798458335" target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp</a></footer>
 <nav class="mobile-action-bar" aria-label="Contato pelo WhatsApp" style="grid-template-columns:1fr"><a class="action-whatsapp" href="https://wa.me/556798458335" target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp</a></nav>
+<script>
+/* Pré-agendamento: apenas prepara a conversa, sem enviar ou confirmar horários. */
+(() => {
+  'use strict';
+  const category = document.getElementById('booking-category');
+  const day = document.getElementById('booking-day');
+  const period = document.getElementById('booking-period');
+  const link = document.getElementById('booking-whatsapp');
+  const existingLink = document.querySelector('#contato > a[href^="https://wa.me/"]');
+  if (category && day && period && link && existingLink) {
+    const updateLink = () => {
+      const message = [
+        'Olá! Gostaria de consultar a disponibilidade para um pré-agendamento.',
+        `Categoria: ${category.value}`,
+        `Dia de preferência: ${day.value}`,
+        `Turno de preferência: ${period.value}`
+      ].join('\n');
+      const url = new URL(existingLink.href);
+      url.searchParams.set('text', message);
+      link.href = url.href;
+    };
+    [category, day, period].forEach(field => field.addEventListener('change', updateLink));
+    link.addEventListener('click', updateLink);
+    window.addEventListener('pageshow', updateLink);
+    updateLink();
+  }
+
+  const button = document.getElementById('copy-address');
+  const status = document.getElementById('copy-address-status');
+  if (!button || !status) return;
+  const address = 'R. Manoel Santiago, 850 — Dourados/MS';
+  let copying = false;
+  const fallbackCopy = () => {
+    const activeElement = document.activeElement;
+    const field = document.createElement('textarea');
+    field.value = address;
+    field.readOnly = true;
+    field.setAttribute('aria-label', 'Endereço para copiar');
+    field.style.cssText = 'position:fixed;top:0;left:-9999px;width:1px;height:1px;font-size:16px;';
+    document.body.appendChild(field);
+    try {
+      field.focus({ preventScroll: true });
+      field.select();
+      field.setSelectionRange(0, field.value.length);
+      return document.execCommand('copy');
+    } catch {
+      return false;
+    } finally {
+      field.remove();
+      activeElement?.focus({ preventScroll: true });
+    }
+  };
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    if (copying) return;
+    copying = true;
+    button.setAttribute('aria-busy', 'true');
+    status.textContent = 'Copiando endereço…';
+    let copied = false;
+    try {
+      if (window.isSecureContext && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(address);
+        copied = true;
+      }
+    } catch {
+      copied = false;
+    }
+    if (!copied) copied = fallbackCopy();
+    status.textContent = copied
+      ? 'Endereço copiado!'
+      : `Não foi possível copiar automaticamente. Selecione e copie: ${address}`;
+    button.removeAttribute('aria-busy');
+    copying = false;
+  });
+})();
+</script>
 </body>
 </html>
