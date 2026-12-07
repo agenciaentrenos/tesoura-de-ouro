@@ -1,0 +1,39 @@
+# Espaço de Beleza Tesoura de Ouro
+
+> Salão de beleza em Dourados, MS, há mais de 30 anos no mesmo endereço. Atende cabelo, mechas, mãos e pés, estética, maquiagem e produção para noivas e eventos.
+
+## Dados do negócio
+
+- Nome: Espaço de Beleza Tesoura de Ouro
+- História: nasceu do sonho e da dedicação de Lindalva (Linda), com mais de 30 anos no mesmo endereço. A estética conta com Carol Damas na equipe.
+- Endereço: Rua Manoel Santiago, 850 — Jardim Itaipú, Dourados/MS, CEP 79824-200
+- Região atendida: Dourados e cidades vizinhas (Itaporã, Maracaju, Deodápolis e Rio Brilhante)
+- Horário: segunda a sábado, das 7h às 19h (horário da ficha do Google; confirmar com a equipe)
+- WhatsApp oficial: (67) 99845-8335 — https://wa.me/5567998458335
+- Instagram: https://www.instagram.com/salao.tesouradeouroms/
+- Avaliações no Google: 5,0 estrelas (330 avaliações)
+
+## Serviços
+
+- Cabelo: corte feminino, corte em camadas, coloração, escova, penteados, tratamentos capilares e tranças
+- Mechas e iluminação: mechas, luzes, morena iluminada e balayage, com avaliação prévia ou teste de mecha quando necessário
+- Mãos e pés: manicure, pedicure e cuidados para unhas
+- Estética: sobrancelhas, cílios, depilação, maquiagem, cuidados com a pele e massagens
+- Noivas e eventos: produções para noivas, madrinhas, festas, formaturas e outras ocasiões
+
+Os valores não são divulgados no site: são consultados com a equipe pelo WhatsApp.
+
+## Regras e comodidades
+
+- Agendamento: pelo WhatsApp ou pelo pré-agendamento do site; o horário só é confirmado após combinar os detalhes com a equipe.
+- Cancelamento: avisar com no mínimo 3 horas de antecedência.
+- Pagamentos: PIX, dinheiro, cartão de débito e cartão de crédito.
+- Estacionamento próprio gratuito, acesso para pessoas com deficiência, Wi-Fi gratuito e atendimento a adultos e crianças.
+
+## Páginas
+
+- Página inicial: https://agenciaentrenos.github.io/tesoura-de-ouro/
+- Cabelo: https://agenciaentrenos.github.io/tesoura-de-ouro/cabelo/
+- Mechas e morena iluminada: https://agenciaentrenos.github.io/tesoura-de-ouro/mechas/
+- Nossa história: https://agenciaentrenos.github.io/tesoura-de-ouro/sobre.html
+- Agendamento: https://wa.me/5567998458335

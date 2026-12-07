@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agenciaentrenos.github.io/tesoura-de-ouro/sitemap.xml

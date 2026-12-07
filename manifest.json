@@ -1,0 +1,11 @@
+{
+  "name": "Espaço de Beleza Tesoura de Ouro",
+  "short_name": "Tesoura de Ouro",
+  "description": "Cabelo, mechas, mãos e pés, estética e noivas em Dourados, MS.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "pt-BR",
+  "background_color": "#fffaf1",
+  "theme_color": "#1f1814"
+}
