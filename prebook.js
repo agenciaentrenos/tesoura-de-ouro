@@ -109,4 +109,20 @@
   });
   window.addEventListener('pageshow', updateLink);
   updateLink();
+
+  // Abertura direta via link externo (ex: Perfil da Empresa no Google)
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('agendar') === '1') {
+    const requestedService = params.get('servico');
+    if (requestedService) {
+      const match = [...form.querySelectorAll('input[name="servico"]')].find(
+        (input) => input.value.toLowerCase() === requestedService.trim().toLowerCase()
+      );
+      if (match) {
+        match.checked = true;
+        updateLink();
+      }
+    }
+    document.getElementById('prebook-open')?.click();
+  }
 })();
