@@ -3,156 +3,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Há mais de 30 anos em Dourados, MS, o Espaço de Beleza Tesoura de Ouro oferece cabelo, mechas, mãos e pés, estética, maquiagem e produção para noivas e eventos. Agende pelo WhatsApp.">
+<title>Espaço de Beleza Tesoura de Ouro | Cabelo, Mechas e Estética em Dourados, MS</title>
+<meta name="description" content="Há mais de 30 anos em Dourados, MS, o Espaço de Beleza Tesoura de Ouro oferece cabelo, mechas, mãos e pés, estética, maquiagem e produção para noivas e eventos. Pré-agende pelo WhatsApp.">
 <meta name="theme-color" content="#1f1814">
 <link rel="canonical" href="https://agenciaentrenos.github.io/tesoura-de-ouro/">
+<link rel="manifest" href="./manifest.json">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Espaço de Beleza Tesoura de Ouro | Cabelo, Estética e Noivas em Dourados, MS">
-<meta property="og:description" content="Há mais de 30 anos em Dourados, MS, o Espaço de Beleza Tesoura de Ouro oferece cabelo, mechas, mãos e pés, estética, maquiagem e produção para noivas e eventos. Agende pelo WhatsApp.">
+<meta property="og:title" content="Espaço de Beleza Tesoura de Ouro | Cabelo, Mechas e Estética em Dourados, MS">
+<meta property="og:description" content="Há mais de 30 anos em Dourados, MS, o Espaço de Beleza Tesoura de Ouro oferece cabelo, mechas, mãos e pés, estética, maquiagem e produção para noivas e eventos. Pré-agende pelo WhatsApp.">
 <meta property="og:url" content="https://agenciaentrenos.github.io/tesoura-de-ouro/">
-<meta property="og:image" content="https://agenciaentrenos.github.io/tesoura-de-ouro/assets/hero-salao.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Espaço de Beleza Tesoura de Ouro | Cabelo, Mechas e Estética em Dourados, MS">
+<meta name="twitter:description" content="Há mais de 30 anos em Dourados, MS, o Espaço de Beleza Tesoura de Ouro oferece cabelo, mechas, mãos e pés, estética, maquiagem e produção para noivas e eventos. Pré-agende pelo WhatsApp.">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="mobile-ui.css">
+<link rel="stylesheet" href="extras.css">
+<link rel="stylesheet" href="prebook.css">
 <script src="mobile-ui.js" defer></script>
-<style>
-/* Conversão e acessibilidade: mantém a paleta e as fontes existentes. */
-:is(a, button, input, select, textarea):focus-visible {
-  outline: 3px solid #805718;
-  outline-offset: 4px;
-  box-shadow: 0 0 0 2px var(--cream);
-}
-.site-header :is(a, button):focus-visible,
-.hero a:focus-visible,
-.whatsapp-float:focus-visible {
-  outline-color: var(--gold-light);
-  box-shadow: 0 0 0 2px var(--dark);
-}
-.quick-booking {
-  max-width: 760px;
-  margin: 32px auto;
-  padding: clamp(20px, 4vw, 32px);
-  border: 1px solid #d8cbb6;
-  border-radius: 16px;
-  background: var(--cream);
-  text-align: left;
-}
-.quick-booking h3 {
-  margin: 0 0 12px;
-  color: var(--dark);
-  font: 400 clamp(1.5rem, 3vw, 2rem)/1.2 Georgia, serif;
-}
-.quick-booking p { max-width: none; }
-.quick-booking .quick-booking-note {
-  margin: 16px 0 0;
-  font-size: .9rem;
-}
-.booking-fieldset { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
-.booking-fieldset legend { margin: 0 0 8px; padding: 0; color: var(--text); font-weight: 700; }
-.booking-fieldset legend span { color: var(--muted); font-weight: 400; }
-.booking-options { display: grid; gap: 12px; }
-.booking-options-services, .booking-options-periods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.booking-options-days { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.booking-option {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  min-width: 0;
-  min-height: 48px;
-  padding: 12px;
-  border: 1px solid var(--muted);
-  border-radius: 8px;
-  background: var(--cream);
-  color: var(--text);
-  cursor: pointer;
-}
-.booking-option input { flex: 0 0 auto; width: 20px; height: 20px; margin: 2px 0 0; accent-color: #805718; }
-.booking-option span { display: block; min-width: 0; }
-.booking-option small { display: block; margin-top: 2px; color: var(--muted); font-size: .85rem; line-height: 1.4; }
-.booking-option:has(input:checked) { border-color: #805718; background: #f2eadb; }
-.booking-option:focus-within { outline: 3px solid #805718; outline-offset: 2px; }
-.booking-summary { min-height: 3.3em; margin: 0 0 16px; color: var(--text); font-size: .95rem; overflow-wrap: anywhere; }
-.where-to-go {
-  max-width: 760px;
-  margin: 32px auto 0;
-  padding: clamp(20px, 4vw, 32px);
-  border: 1px solid #d8cbb6;
-  border-radius: 16px;
-  background: var(--cream);
-}
-.where-to-go h3 {
-  margin: 0 0 12px;
-  color: var(--dark);
-  font: 400 clamp(1.5rem, 3vw, 2rem)/1.2 Georgia, serif;
-}
-.where-to-go .contact-info { margin-top: 0 !important; color: var(--text); font-weight: 700; }
-.where-to-go .where-note { margin-bottom: 20px; }
-.where-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
-.where-actions .copy-address { margin: 0; }
-.copy-address {
-  display: block;
-  min-height: 48px;
-  margin: 16px auto 0;
-  padding: 12px 20px;
-  border: 1px solid #b6a381;
-  border-radius: 12px;
-  background: var(--cream);
-  color: var(--dark);
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-.copy-address:hover { background: var(--gold-light); }
-.copy-address[hidden] { display: none; }
-.cta-section .copy-address-status {
-  min-height: 3.3em;
-  margin: 8px auto 0;
-  color: var(--text);
-  overflow-wrap: anywhere;
-}
-@media (max-width: 820px) {
-  .quick-booking .hero-cta { width: 100%; }
-  #contato :is(a, button, select, input) {
-    scroll-margin-top: calc(var(--site-header-height, 88px) + 20px);
-    scroll-margin-bottom: calc(var(--mobile-bar-height, 76px) + 20px);
-  }
-}
-@media (max-width: 560px) {
-  .booking-options-services, .booking-options-periods, .booking-options-days { grid-template-columns: minmax(0, 1fr); }
-  .where-actions { flex-direction: column; align-items: stretch; }
-  .where-actions .copy-address, .where-actions .hero-cta { width: 100%; }
-}
-</style>
+<script src="prebook.js" defer data-prebook></script>
 <noscript><style>@media(max-width:820px){.site-header{grid-template-columns:minmax(0,1fr)}.site-header .mobile-menu-toggle{display:none!important}.site-header nav:not(.mobile-menu){display:flex!important;flex-wrap:wrap;grid-column:1/-1;gap:8px 16px}}</style></noscript>
-<title>Espaço de Beleza Tesoura de Ouro | Cabelo, Estética e Noivas em Dourados, MS</title>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BeautySalon",
-  "name": "Espaço de Beleza Tesoura de Ouro",
-  "url": "https://agenciaentrenos.github.io/tesoura-de-ouro/",
-  "telephone": "+5567998458335",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Rua Manoel Santiago, 850",
-    "addressLocality": "Dourados",
-    "addressRegion": "MS",
-    "postalCode": "79824-200",
-    "addressCountry": "BR"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-    "opens": "07:00",
-    "closes": "19:00"
-  },
-  "paymentAccepted": "PIX, Dinheiro, Cartão de Débito, Cartão de Crédito",
-  "sameAs": ["https://www.instagram.com/salao.tesouradeouroms/"],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "330"
-  }
+  "@graph": [
+    {
+      "@type": "BeautySalon",
+      "@id": "https://agenciaentrenos.github.io/tesoura-de-ouro/#salao",
+      "name": "Espaço de Beleza Tesoura de Ouro",
+      "url": "https://agenciaentrenos.github.io/tesoura-de-ouro/",
+      "telephone": "+5567998458335",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Manoel Santiago, 850",
+        "addressLocality": "Dourados",
+        "addressRegion": "MS",
+        "postalCode": "79824-200",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {"@type": "City", "name": "Dourados"},
+        {"@type": "City", "name": "Itaporã"},
+        {"@type": "City", "name": "Maracaju"},
+        {"@type": "City", "name": "Deodápolis"},
+        {"@type": "City", "name": "Rio Brilhante"}
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "paymentAccepted": "PIX, Dinheiro, Cartão de Débito, Cartão de Crédito",
+      "amenityFeature": [
+        {"@type": "LocationFeatureSpecification", "name": "Estacionamento próprio gratuito", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Acesso para pessoas com deficiência", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Wi-Fi gratuito", "value": true}
+      ],
+      "sameAs": ["https://www.instagram.com/salao.tesouradeouroms/"],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "330"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cabelo", "description": "Corte feminino e em camadas, coloração, escova, penteados, tratamentos capilares e tranças.", "url": "https://agenciaentrenos.github.io/tesoura-de-ouro/cabelo/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mechas e Iluminação", "description": "Mechas, luzes, morena iluminada e balayage.", "url": "https://agenciaentrenos.github.io/tesoura-de-ouro/mechas/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mãos e Pés", "description": "Manicure, pedicure e cuidados para unhas."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Estética", "description": "Sobrancelhas, cílios, depilação, maquiagem, cuidados com a pele e massagens."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Noivas e Eventos", "description": "Produções para noivas, madrinhas, festas, formaturas e outras ocasiões."}}
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "Pré-agendar pelo WhatsApp",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/5567998458335",
+          "inLanguage": "pt-BR",
+          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+        },
+        "result": {"@type": "Reservation", "name": "Pré-agendamento pelo WhatsApp"}
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://agenciaentrenos.github.io/tesoura-de-ouro/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Tem estacionamento gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O espaço tem estacionamento próprio gratuito."}},
+        {"@type": "Question", "name": "O espaço tem acessibilidade?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O espaço tem acesso para pessoas com deficiência."}},
+        {"@type": "Question", "name": "Quais são as formas de pagamento?", "acceptedAnswer": {"@type": "Answer", "text": "Aceitamos PIX, dinheiro, cartão de débito e cartão de crédito."}},
+        {"@type": "Question", "name": "Como funciona o agendamento?", "acceptedAnswer": {"@type": "Answer", "text": "Use o pré-agendamento do site ou fale direto pelo WhatsApp (67) 99845-8335. Informe os serviços, os dias e o turno de preferência. O horário só é confirmado após combinar os detalhes com a equipe."}},
+        {"@type": "Question", "name": "Preciso fazer teste de mecha?", "acceptedAnswer": {"@type": "Answer", "text": "Quando necessário, a equipe indica avaliação prévia ou teste de mecha antes do serviço. Converse pelo WhatsApp para saber o que se aplica ao seu caso."}},
+        {"@type": "Question", "name": "Como consulto os valores?", "acceptedAnswer": {"@type": "Answer", "text": "Os valores são consultados com a equipe pelo WhatsApp, junto com duração e disponibilidade."}},
+        {"@type": "Question", "name": "Qual é a regra de cancelamento?", "acceptedAnswer": {"@type": "Answer", "text": "Para cancelar, avise com no mínimo 3 horas de antecedência."}}
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -173,54 +123,30 @@
 </header>
 <main>
 <section class="hero" id="inicio"><div class="hero-content"><span class="eyebrow">30 ANOS REALÇANDO SUA BELEZA</span><h1>Sua beleza merece uma experiência de ouro</h1><p>Há mais de 30 anos, transformamos cabelos, unhas e momentos especiais em uma experiência de beleza, cuidado e sofisticação em Dourados.</p><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp <span aria-hidden="true">→</span></a><div class="hero-proof"><span>Mais de 30 anos no mesmo endereço</span><span>Produtos premium</span><span>Atendimento personalizado</span></div></div></section>
-<section class="section services-section" id="servicos"><span class="eyebrow">NOSSOS SERVIÇOS</span><h2>Cuidados completos para sua beleza</h2><p class="section-lead">Encontre cabelo, mãos, pés, estética, maquiagem e produção para ocasiões especiais em um só lugar. Consulte com nossa equipe pelo WhatsApp os serviços disponíveis, valores, duração e horários.</p><div class="cards"><article class="card"><h3>Cabelo</h3><p>Corte feminino e em camadas, coloração, mechas, morena iluminada, balayage, escova, penteados, tratamentos capilares, tranças e outras opções disponíveis na agenda.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20de%20cabelo%20%28corte%2C%20colora%C3%A7%C3%A3o%2C%20mechas%20ou%20tratamentos%29%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar serviços de cabelo →</a></article><article class="card"><h3>Mãos e pés</h3><p>Manicure, pedicure, cuidados para unhas e outros atendimentos disponíveis no espaço.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20de%20m%C3%A3os%20e%20p%C3%A9s%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar mãos e pés →</a></article><article class="card"><h3>Estética</h3><p>Sobrancelhas, cílios, depilação, maquiagem, cuidados com a pele e massagens.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20de%20est%C3%A9tica%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar estética →</a></article><article class="card"><h3>Noivas e eventos</h3><p>Produções especiais para noivas, madrinhas, festas, formaturas e outras ocasiões importantes.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20produ%C3%A7%C3%A3o%20para%20noivas%20e%20eventos%20e%20a%20disponibilidade%20de%20datas." target="_blank" rel="noopener noreferrer">Consultar opções para eventos →</a></article></div><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar serviços pelo WhatsApp →</a></section>
+<section class="section services-section" id="servicos"><span class="eyebrow">NOSSOS SERVIÇOS</span><h2>Cuidados completos para sua beleza</h2><p class="section-lead">Encontre cabelo, mãos, pés, estética, maquiagem e produção para ocasiões especiais em um só lugar. Consulte com nossa equipe pelo WhatsApp os serviços disponíveis, valores, duração e horários.</p><div class="cards"><article class="card"><h3>Cabelo</h3><p>Corte feminino e em camadas, coloração, mechas, morena iluminada, balayage, escova, penteados, tratamentos capilares, tranças e outras opções disponíveis na agenda.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20de%20cabelo%20%28corte%2C%20colora%C3%A7%C3%A3o%2C%20mechas%20ou%20tratamentos%29%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar serviços de cabelo →</a></article><article class="card"><h3>Mãos e pés</h3><p>Manicure, pedicure, cuidados para unhas e outros atendimentos disponíveis no espaço.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20de%20m%C3%A3os%20e%20p%C3%A9s%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar mãos e pés →</a></article><article class="card"><h3>Estética</h3><p>Sobrancelhas, cílios, depilação, maquiagem, cuidados com a pele e massagens.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20de%20est%C3%A9tica%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar estética →</a></article><article class="card"><h3>Noivas e eventos</h3><p>Produções especiais para noivas, madrinhas, festas, formaturas e outras ocasiões importantes.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20produ%C3%A7%C3%A3o%20para%20noivas%20e%20eventos%20e%20a%20disponibilidade%20de%20datas." target="_blank" rel="noopener noreferrer">Consultar opções para eventos →</a></article></div><div class="service-pages"><a href="./cabelo/">Ver página de cabelo, cortes e tratamentos →</a><a href="./mechas/">Ver mechas e morena iluminada →</a></div><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20os%20servi%C3%A7os%20dispon%C3%ADveis%2C%20valores%20e%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar serviços pelo WhatsApp →</a></section>
 <section class="section split" id="sobre-resumo"><div><span class="eyebrow">NOSSA HISTÓRIA</span><h2>Beleza construída com dedicação</h2></div><div><p>O Espaço de Beleza Tesoura de Ouro nasceu do sonho e da dedicação de Lindalva. Há mais de 30 anos no mesmo endereço, o espaço busca capacitação, novidades e aprimoramento constante para atender Dourados e região.</p><p><a href="sobre.html">Conheça nossa história →</a></p></div></section>
 <section class="section highlight"><span class="eyebrow">CONFORTO E FACILIDADES</span><h2>Um espaço preparado para receber você</h2><div class="benefits"><div><strong>Estacionamento</strong><span>Gratuito</span></div><div><strong>Para todos</strong><span>Adultos e crianças</span></div><div><strong>Acessível</strong><span>Acesso para pessoas com deficiência</span></div><div><strong>Comodidade</strong><span>Wi-Fi gratuito</span></div></div></section>
+<section class="section first-visit" id="primeira-vez"><span class="eyebrow">PRIMEIRA VISITA</span><h2>Como é sua primeira vez aqui</h2><div class="benefits"><div><strong>Chegada</strong><span>Rua Manoel Santiago, 850, no Jardim Itaipú. Ao chegar, fale com a equipe na recepção.</span></div><div><strong>Estacionamento</strong><span>Estacionamento próprio gratuito.</span></div><div><strong>Acessibilidade</strong><span>Acesso para pessoas com deficiência.</span></div><div><strong>Sem pressa</strong><span>Atendimento sem pressa, para adultos e crianças.</span></div></div></section>
 <section class="section testimonials" id="avaliacoes"><span class="eyebrow">AVALIAÇÕES DO GOOGLE</span><h2>Quem vive a experiência recomenda</h2><p class="section-lead"><strong>5,0 estrelas</strong> · 330 avaliações no Google</p><div class="cards"><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“Excelente atendimento ótimo!! Recomendo.”</p><cite>— Maria Eulina</cite></blockquote><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“Passei no Tesoura de Ouro pra cortar o cabelo e foi a melhor escolha. Fui super bem atendida, o corte ficou impecável, do jeitinho que pedi. Saí de lá me sentindo renovada!”</p><cite>— Jessica Pedroso</cite></blockquote><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“Fiz cabelo, pé, mão e massagem. Todos os atendimentos foram ótimos; da dona às colaboradoras, todas muito simpáticas e profissionais!”</p><cite>— Kamila Teodoro</cite></blockquote><blockquote class="card"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>“O salão cuida das minhas luzes há 15 anos. Além dos cabelos perfeitos, tem um ambiente acolhedor. Super indico!”</p><cite>— Margareth Hortênci</cite></blockquote></div><a class="reviews-cta" href="https://www.google.com/search?q=avalia%C3%A7%C3%B5es+sobre+sal%C3%A3o+de+beleza+tesoura+de+ouro+dourados" target="_blank" rel="noopener noreferrer">Ver mais avaliações no Google →</a></section>
-<section class="section process"><span class="eyebrow">FALE COM NOSSA EQUIPE</span><h2>Seu próximo momento de beleza começa aqui</h2><div class="steps"><div><strong>01</strong><h3>Abra o WhatsApp</h3><p>Fale com nossa equipe para consultar serviços, profissionais e horários disponíveis.</p></div><div><strong>02</strong><h3>Conte o que você procura</h3><p>Informe o serviço desejado e sua preferência de dia e horário.</p></div><div><strong>03</strong><h3>Combine os detalhes</h3><p>Confirme os detalhes com nossa equipe. Para cancelar, avise com no mínimo 3 horas de antecedência.</p></div></div><p><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp →</a></p></section>
-<section class="section instagram-section" id="instagram"><span class="eyebrow">ACOMPANHE NOSSO TRABALHO</span><h2>Veja nossas novidades no Instagram</h2><p class="section-lead">Confira nossos trabalhos, novidades e inspirações no perfil oficial do salão.</p><a class="instagram-cta" href="https://www.instagram.com/salao.tesouradeouroms/" target="_blank" rel="noopener noreferrer">Ver Instagram @salao.tesouradeouroms →</a></section>
-<section class="cta-section" id="contato"><span class="eyebrow">SEU MOMENTO COMEÇA AGORA</span><h2>Está na hora de cuidar de você</h2><p>Fale com nossa equipe pelo WhatsApp.</p><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Consultar horários pelo WhatsApp <span aria-hidden="true">→</span></a>
-<div class="quick-booking" id="quick-booking" role="group" aria-labelledby="quick-booking-title" aria-describedby="quick-booking-help">
-  <h3 id="quick-booking-title">Pré-agendamento rápido</h3>
-  <p id="quick-booking-help">Marque um ou mais serviços e dias, escolha o turno e consulte a disponibilidade com nossa equipe pelo WhatsApp.</p>
-  <fieldset class="booking-fieldset">
-    <legend>Serviços <span>(opcional)</span></legend>
-    <div class="booking-options booking-options-services">
-      <label class="booking-option"><input type="checkbox" name="servico" value="Cabelo"><span><strong>Cabelo</strong><small>Corte, coloração, mechas, tratamentos, escova/penteado</small></span></label>
-      <label class="booking-option"><input type="checkbox" name="servico" value="Mãos e pés"><span><strong>Mãos e pés</strong><small>Manicure, pedicure, cuidados com unhas</small></span></label>
-      <label class="booking-option"><input type="checkbox" name="servico" value="Estética"><span><strong>Estética</strong><small>Sobrancelhas, cílios, depilação, maquiagem, pele, massagens</small></span></label>
-      <label class="booking-option"><input type="checkbox" name="servico" value="Noivas e eventos"><span><strong>Noivas e eventos</strong><small>Produção para noivas, madrinhas e eventos</small></span></label>
-    </div>
-  </fieldset>
-  <fieldset class="booking-fieldset">
-    <legend>Dias de preferência <span>(opcional)</span></legend>
-    <div class="booking-options booking-options-days">
-      <label class="booking-option"><input type="checkbox" name="dia" value="Segunda"><span>Segunda</span></label>
-      <label class="booking-option"><input type="checkbox" name="dia" value="Terça"><span>Terça</span></label>
-      <label class="booking-option"><input type="checkbox" name="dia" value="Quarta"><span>Quarta</span></label>
-      <label class="booking-option"><input type="checkbox" name="dia" value="Quinta"><span>Quinta</span></label>
-      <label class="booking-option"><input type="checkbox" name="dia" value="Sexta"><span>Sexta</span></label>
-      <label class="booking-option"><input type="checkbox" name="dia" value="Sábado"><span>Sábado</span></label>
-    </div>
-  </fieldset>
-  <fieldset class="booking-fieldset">
-    <legend>Turno de preferência</legend>
-    <div class="booking-options booking-options-periods">
-      <label class="booking-option"><input type="radio" name="turno" value="Manhã (7h–12h)"><span>Manhã (7h–12h)</span></label>
-      <label class="booking-option"><input type="radio" name="turno" value="Tarde (12h–17h)"><span>Tarde (12h–17h)</span></label>
-      <label class="booking-option"><input type="radio" name="turno" value="Fim da tarde (17h–19h)"><span>Fim da tarde (17h–19h)</span></label>
-      <label class="booking-option"><input type="radio" name="turno" value="A combinar" checked><span>A combinar</span></label>
-    </div>
-  </fieldset>
-  <p class="booking-summary" id="booking-summary" role="status" aria-live="polite" aria-atomic="true"></p>
-  <a class="hero-cta" id="booking-whatsapp" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20para%20um%20pr%C3%A9-agendamento.%0AServi%C3%A7os%3A%20gostaria%20de%20consultar%20os%20servi%C3%A7os%20dispon%C3%ADveis%0ADias%20de%20prefer%C3%AAncia%3A%20A%20combinar%0ATurno%20de%20prefer%C3%AAncia%3A%20A%20combinar" target="_blank" rel="noopener noreferrer" aria-describedby="booking-note">Consultar disponibilidade no WhatsApp <span aria-hidden="true">→</span></a>
-  <p class="quick-booking-note" id="booking-note">Abre em nova aba. O horário só será confirmado após combinar os detalhes com a equipe.</p>
-  <noscript><p>Para informar suas preferências, escreva os serviços, os dias e o turno na conversa do WhatsApp.</p></noscript>
+<section class="section process"><span class="eyebrow">FALE COM NOSSA EQUIPE</span><h2>Seu próximo momento de beleza começa aqui</h2><div class="steps"><div><strong>01</strong><h3>Abra o WhatsApp</h3><p>Fale com nossa equipe para consultar serviços, profissionais e horários disponíveis.</p></div><div><strong>02</strong><h3>Conte o que você procura</h3><p>Informe o serviço desejado e sua preferência de dia e horário.</p></div><div><strong>03</strong><h3>Combine os detalhes</h3><p>Confirme os detalhes com nossa equipe. Para cancelar, avise com no mínimo 3 horas de antecedência.</p></div></div><p><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20combinar%20o%20melhor%20hor%C3%A1rio%20para%20um%20atendimento." target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp →</a></p></section>
+<section class="section faq-section" id="faq"><span class="eyebrow">COMBINADO TRANSPARENTE</span><h2>Perguntas frequentes</h2><p class="section-lead">Valores e disponibilidade são consultados com a equipe pelo WhatsApp. Para cancelar, avise com no mínimo 3 horas de antecedência.</p>
+<div class="faq-list">
+<details class="faq-item"><summary>Tem estacionamento gratuito?</summary><p>Sim. O espaço tem estacionamento próprio gratuito.</p></details>
+<details class="faq-item"><summary>O espaço tem acessibilidade?</summary><p>Sim. O espaço tem acesso para pessoas com deficiência.</p></details>
+<details class="faq-item"><summary>Quais são as formas de pagamento?</summary><p>Aceitamos PIX, dinheiro, cartão de débito e cartão de crédito.</p></details>
+<details class="faq-item"><summary>Como funciona o agendamento?</summary><p>Use o pré-agendamento do site ou fale direto pelo WhatsApp (67) 99845-8335. Informe os serviços, os dias e o turno de preferência. O horário só é confirmado após combinar os detalhes com a equipe.</p></details>
+<details class="faq-item"><summary>Preciso fazer teste de mecha?</summary><p>Quando necessário, a equipe indica avaliação prévia ou teste de mecha antes do serviço. Converse pelo WhatsApp para saber o que se aplica ao seu caso.</p></details>
+<details class="faq-item"><summary>Como consulto os valores?</summary><p>Os valores são consultados com a equipe pelo WhatsApp, junto com duração e disponibilidade.</p></details>
+<details class="faq-item"><summary>Qual é a regra de cancelamento?</summary><p>Para cancelar, avise com no mínimo 3 horas de antecedência.</p></details>
 </div>
+<a class="hero-cta faq-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20atendimento." target="_blank" rel="noopener noreferrer">Tirar dúvidas pelo WhatsApp →</a></section>
+<section class="section instagram-section" id="instagram"><span class="eyebrow">ACOMPANHE NOSSO TRABALHO</span><h2>Veja nossas novidades no Instagram</h2><p class="section-lead">Confira nossos trabalhos, novidades e inspirações no perfil oficial do salão.</p><a class="instagram-cta" href="https://www.instagram.com/salao.tesouradeouroms/" target="_blank" rel="noopener noreferrer">Ver Instagram @salao.tesouradeouroms →</a></section>
+<section class="cta-section" id="contato"><span class="eyebrow">SEU MOMENTO COMEÇA AGORA</span><h2>Está na hora de cuidar de você</h2><p>Fale com nossa equipe pelo WhatsApp.</p><a class="hero-cta" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20hor%C3%A1rios.%20Posso%20informar%20o%20servi%C3%A7o%20e%20os%20dias%20de%20prefer%C3%AAncia." target="_blank" rel="noopener noreferrer">Consultar horários pelo WhatsApp <span aria-hidden="true">→</span></a>
+<p><button type="button" class="btn-outline" data-prebook-open hidden>Abrir pré-agendamento</button></p>
 <div class="where-to-go" role="group" aria-labelledby="where-title">
   <h3 id="where-title">Onde ir</h3>
   <p class="contact-info">Rua Manoel Santiago, 850 — Jardim Itaipú, Dourados/MS<br>Segunda a sábado, das 7h às 19h.</p>
-  <p class="where-note">Atendimento presencial no espaço. Ao chegar, fale com a equipe na recepção. Estacionamento gratuito e acesso para pessoas com deficiência.</p>
+  <p class="where-note">Atendimento presencial no espaço. Ao chegar, fale com a equipe na recepção. Estacionamento gratuito e acesso para pessoas com deficiência. Atendemos Dourados e cidades vizinhas, como Itaporã, Maracaju, Deodápolis e Rio Brilhante.</p>
   <div class="where-actions">
     <button class="copy-address" id="copy-address" type="button" aria-describedby="copy-address-status" hidden>Copiar endereço</button>
     <a class="hero-cta" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Manoel+Santiago,+850+-+Jardim+Itaip%C3%BA,+Dourados,+MS&travelmode=driving" target="_blank" rel="noopener noreferrer">Como chegar →</a>
@@ -229,42 +155,9 @@
 </div></section>
 </main>
 <a class="whatsapp-float" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">WhatsApp</a>
-<footer><strong>Espaço de Beleza Tesoura de Ouro</strong><p>+ de 30 anos transformando beleza em arte.</p><p>Pagamentos: PIX, dinheiro, débito e crédito.</p><a href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp</a></footer>
+<footer><strong>Espaço de Beleza Tesoura de Ouro</strong><p>+ de 30 anos transformando beleza em arte.</p><p>Pagamentos: PIX, dinheiro, débito e crédito.</p></footer>
 <nav class="mobile-action-bar" aria-label="Contato pelo WhatsApp" style="grid-template-columns:1fr"><a class="action-whatsapp" href="https://wa.me/5567998458335?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20servi%C3%A7os%20e%20a%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp</a></nav>
 <script>
-/* Pré-agendamento: apenas prepara a conversa, sem enviar ou confirmar horários. */
-(() => {
-  'use strict';
-  const WHATSAPP_URL = 'https://wa.me/5567998458335';
-  const form = document.getElementById('quick-booking');
-  const link = document.getElementById('booking-whatsapp');
-  const summary = document.getElementById('booking-summary');
-  if (form && link && summary) {
-    const joinList = items => items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} e ${items[items.length - 1]}`;
-    const checked = name => [...form.querySelectorAll(`input[name="${name}"]:checked`)].map(input => input.value);
-    const buildLines = () => {
-      const services = checked('servico');
-      const days = checked('dia');
-      const period = form.querySelector('input[name="turno"]:checked')?.value || 'A combinar';
-      return [
-        services.length ? `Serviços: ${joinList(services)}` : 'Serviços: gostaria de consultar os serviços disponíveis',
-        `Dias de preferência: ${days.length ? joinList(days) : 'A combinar'}`,
-        `Turno de preferência: ${period}`
-      ];
-    };
-    const updateLink = () => {
-      const lines = buildLines();
-      const message = ['Olá! Gostaria de consultar a disponibilidade para um pré-agendamento.', ...lines].join('\n');
-      link.href = `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`;
-      summary.textContent = `Sua mensagem: ${lines.join(' · ')}.`;
-    };
-    form.addEventListener('change', updateLink);
-    link.addEventListener('click', updateLink);
-    window.addEventListener('pageshow', updateLink);
-    updateLink();
-  }
-})();
-
 /* Copiar endereço com alternativa para ambientes restritos. */
 (() => {
   'use strict';
